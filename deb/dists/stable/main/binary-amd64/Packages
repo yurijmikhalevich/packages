@@ -1,0 +1,48 @@
+Package: rclip
+Architecture: amd64
+Version: 5.1.3
+Priority: optional
+Maintainer: Yurij Mikhalevich <yurij@mikhalevi.ch>
+Installed-Size: 39696
+Depends: libc6 (>= 2.28), libgcc-s1, libstdc++6
+Filename: pool/main/r/rclip/rclip_5.1.3_amd64.deb
+Size: 16675984
+MD5sum: 36024e0c3d722eb46a452714b7278dd2
+SHA1: ffb771bce63ecc95bd834269547d467e67bf3a49
+SHA256: 4800c30e00ea5580cc06ffc8e29ec2a46414e60ce82b0a5c475ad3792c55d5bd
+SHA512: d7ceb2b132a300d73244e10b11fc1f6526d34f2b53e8b6f495285f25d117d96beee346781cc3a7e69451d1d18633364ffa4dec2c1caccea0ceb82ad36400cb1a
+Homepage: https://github.com/yurijmikhalevich/rclip
+Description: grep for images – local, offline image search for the terminal
+
+Package: rclip
+Architecture: amd64
+Version: 5.1.5
+Priority: optional
+Maintainer: Yurij Mikhalevich <yurij@mikhalevi.ch>
+Installed-Size: 39699
+Depends: libc6 (>= 2.28), libgcc-s1, libstdc++6
+Filename: pool/main/r/rclip/rclip_5.1.5_amd64.deb
+Size: 16679248
+MD5sum: 95f30888374164ca6dc1c7d86962a25c
+SHA1: 00df42279b95b6768773bd59bec8e807ec5c29af
+SHA256: 29f30a5ad40f5819f94e6e3ba9875350f3ceb56a7efc2e4345c693890e3a7b4b
+SHA512: 841a7331ea3188807fca720c38354d114b55dcf007aae761561b2951507e265ce6e17aad4e6724bd7f9da993f782e834f8ef9ec79883ce4712ca8e2479fadfe4
+Homepage: https://github.com/yurijmikhalevich/rclip
+Description: grep for images – local, offline image search for the terminal
+
+Package: rclip
+Architecture: amd64
+Version: 5.1.6
+Priority: optional
+Maintainer: Yurij Mikhalevich <yurij@mikhalevi.ch>
+Installed-Size: 39699
+Depends: libc6 (>= 2.28), libgcc-s1, libstdc++6
+Filename: pool/main/r/rclip/rclip_5.1.6_amd64.deb
+Size: 16678806
+MD5sum: 8ceac4029d1b21782ca6562e7101028c
+SHA1: e4a1de148cc016b00c0b12aa719a137cf2ff1a37
+SHA256: d74eee3c3c350d91fb4c7d70cc68c0420cc2073cf529ad4850d69a7a147ab1c4
+SHA512: ae96e5bcae8e9a97713cb4401af16cc01bb27c2b973c9f51c358f67ae4414a2e433e803c5e38f36f6b23d7e6adf07d0267599a929796805b8c5dd3f2112cf891
+Homepage: https://github.com/yurijmikhalevich/rclip
+Description: grep for images – local, offline image search for the terminal
+

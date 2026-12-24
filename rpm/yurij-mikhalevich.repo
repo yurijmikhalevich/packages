@@ -1,0 +1,7 @@
+[yurij-mikhalevich]
+name=Yurij Mikhalevich's packages
+baseurl=https://packages.mikhalevi.ch/rpm
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://packages.mikhalevi.ch/signing-key.asc

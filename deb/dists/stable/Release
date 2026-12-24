@@ -1,0 +1,31 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 24 Dec 2026 09:47:52 +0000
+Label: Yurij Mikhalevich
+Origin: Yurij Mikhalevich
+Suite: stable
+MD5Sum:
+ 6ea82b4da0c81a29c61f7d5f983532c3             2382 Release
+ 43fcbdc237f03a589508c6983838ba7f             2052 main/binary-amd64/Packages
+ 24dd3ed683a71e3046330558437a478e              888 main/binary-amd64/Packages.gz
+ a77f269092be47255c7e0c6338b46daf             2052 main/binary-arm64/Packages
+ f4cdb8316f4ec23468dc970cb1bd1c37              885 main/binary-arm64/Packages.gz
+SHA1:
+ 15d16a4947246fac96e6eb1e883f3e85d61da1fa             2382 Release
+ 091ba2478b0a70cc94d5fabfcef6acf734a19c61             2052 main/binary-amd64/Packages
+ 9ecd208551d3d0e6416595ea6b17933dacb035b4              888 main/binary-amd64/Packages.gz
+ d1799dba6c1952b57b4326ec47e5bfe54b4ca566             2052 main/binary-arm64/Packages
+ 6b62a889abb0f7a6b597473dc671e219dafac271              885 main/binary-arm64/Packages.gz
+SHA256:
+ eeb280446c5b384721f983d1be982f395a4ce8712604e4ed871e8622316dd71e             2382 Release
+ 5e5d6588a0633a47247e4d25e5cd5c5011e07e692b39b519698734777b0e4abc             2052 main/binary-amd64/Packages
+ f8fea16e33a8a0d9ccbaef7d5b8a3e4e64ea278f40010d0b5fc62c2e40d9be0c              888 main/binary-amd64/Packages.gz
+ 17c1d8ac2d2069f94eb21437501e46fd27697d4489750673260203be5b7bd3e1             2052 main/binary-arm64/Packages
+ dbaafd25d6d815a6cff4d436462256b7912c66401e2f2fcc9d900aaa3ea22805              885 main/binary-arm64/Packages.gz
+SHA512:
+ 7185bd52d14131319c6940f76f8ed77ae32bbd5a0605a37ebc28fa2a68dcdf1d3f64a6f212d6bd316fafc129dcf4fead2b3ea3564cc23be38b9a63e95c0886dd             2382 Release
+ ef17375e34a25c50ab06e083ff8c9e86a2d437bc81a995d8251636c993c8503d47dadf95de6b3214c35457d038376d515b9115da2d0e81bb98943179d32c138e             2052 main/binary-amd64/Packages
+ 8096389072d5ba4027ca2606a39aefe0337b12952412c8c56aa522f941b6684ca6ee5476b4fe58001c28cfbd3e48f89dc4b687f6e9a4fd2d279404f882f1410a              888 main/binary-amd64/Packages.gz
+ 1d04f448d5e9698ad5eaa150791917f18edf276a9cb5e14049f59004df2f3408f9e4b9619d170a0eb7a7a3e6a8e474d14de081f14bb0f76904662f242d9c9227             2052 main/binary-arm64/Packages
+ b84782516764ae3eb9ca936ed571fd606b2e4aab17437085db14a52b6dba27dddc4c97255b11801edf4a7403444b0ce3003dd90a151e25eaa7f0af4bee98bb04              885 main/binary-arm64/Packages.gz
